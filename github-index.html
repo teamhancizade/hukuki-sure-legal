@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hukuki Süre — Yasal Belgeler</title>
+
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap">
+
+  <style>
+  :root {
+    --color-background: #F7F5F0;
+    --color-foreground: #12263F;
+    --color-primary: #173E67;
+    --color-secondary: #DCE8F2;
+    --color-accent: #8A5718;
+    --color-muted-foreground: #526275;
+    --color-card: #FFFFFF;
+    --color-border: #CDD5DD;
+    --font-heading: 'Source Serif 4', serif;
+    --font-body: 'Source Sans 3', sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 48px 20px;
+    background: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .wrap { width: 100%; max-width: 480px; }
+  .badge { width: 52px; height: 52px; border-radius: 16px; background: var(--color-secondary); color: var(--color-primary); display: flex; align-items: center; justify-content: center; margin: 0 auto 18px; font-size: 24px; }
+  h1 { font-family: var(--font-heading); font-weight: 700; font-size: 26px; text-align: center; margin: 0 0 6px; }
+  p.sub { text-align: center; color: var(--color-muted-foreground); font-size: 14px; line-height: 1.5; margin: 0 0 32px; }
+  .list { display: flex; flex-direction: column; gap: 12px; }
+  a.item { display: flex; align-items: center; justify-content: space-between; gap: 12px; background: var(--color-card); border: 1px solid var(--color-border); border-radius: 14px; padding: 16px 18px; text-decoration: none; color: var(--color-foreground); box-shadow: 0 2px 8px rgba(18,38,63,0.06); }
+  a.item .txt { font-size: 15px; font-weight: 700; }
+  a.item .arrow { color: var(--color-primary); font-size: 18px; }
+  footer { margin-top: 40px; text-align: center; font-size: 12px; color: var(--color-muted-foreground); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="badge">⚖️</div>
+    <h1>Hukuki Süre</h1>
+    <p class="sub">Yasal belgeler ve destek sayfaları</p>
+
+    <div class="list">
+      <a class="item" href="gizlilik-politikasi.html">
+        <span class="txt">Gizlilik Politikası</span>
+        <span class="arrow">→</span>
+      </a>
+      <a class="item" href="kullanim-kosullari.html">
+        <span class="txt">Kullanım Koşulları</span>
+        <span class="arrow">→</span>
+      </a>
+      <a class="item" href="destek.html">
+        <span class="txt">Destek</span>
+        <span class="arrow">→</span>
+      </a>
+    </div>
+
+    <footer>team.hancizade@gmail.com</footer>
+  </div>
+</body>
+</html>
