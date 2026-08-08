@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Hukuki Süre</title>
+</head>
+<body>
+  <p>Yönlendiriliyor… <a href="ana-sayfa.html">Ana Sayfa'ya gitmek için tıklayın</a>.</p>
+  <script src="bildirim.js"></script>
+  <script>
+    // Bir anımsatıcı bildirimine dokunularak açıldıysa, ilgili hesaplamanın
+    // özet ekranına götürür; aksi halde normal şekilde ana sayfaya gider.
+    (function() {
+      function git(kayitId) {
+        window.location.replace(kayitId ? ('hesaplama-zeti.html?id=' + encodeURIComponent(kayitId)) : 'ana-sayfa.html');
+      }
+      if (window.HukukiSureBildirim) {
+        HukukiSureBildirim.tiklamaDinle(git);
+      } else {
+        git(null);
+      }
+    })();
+  </script>
+</body>
+</html>
