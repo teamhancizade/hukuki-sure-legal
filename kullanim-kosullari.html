@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Kullanım Koşulları — Hukuki Süre</title>
+
+  <!-- Tailwind CSS (pinned — matches the renderer/screenshot surfaces) -->
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      theme: { extend: {
+        colors: {
+          background: 'rgb(247 245 240 / <alpha-value>)',
+          foreground: 'rgb(18 38 63 / <alpha-value>)',
+          primary: { DEFAULT: 'rgb(23 62 103 / <alpha-value>)', foreground: 'rgb(255 255 255 / <alpha-value>)' },
+          secondary: { DEFAULT: 'rgb(220 232 242 / <alpha-value>)', foreground: 'rgb(23 62 103 / <alpha-value>)' },
+          accent: { DEFAULT: 'rgb(138 87 24 / <alpha-value>)', foreground: 'rgb(255 255 255 / <alpha-value>)' },
+          muted: { DEFAULT: 'rgb(234 232 226 / <alpha-value>)', foreground: 'rgb(82 98 117 / <alpha-value>)' },
+          card: { DEFAULT: 'rgb(255 255 255 / <alpha-value>)', foreground: 'rgb(18 38 63 / <alpha-value>)' },
+          border: 'rgb(205 213 221 / <alpha-value>)',
+          input: 'rgb(255 255 255 / <alpha-value>)',
+          destructive: { DEFAULT: 'rgb(180 35 24 / <alpha-value>)', foreground: 'rgb(255 255 255 / <alpha-value>)' },
+          success: { DEFAULT: 'rgb(36 107 79 / <alpha-value>)', foreground: 'rgb(255 255 255 / <alpha-value>)' },
+          chart1: 'rgb(23 62 103 / <alpha-value>)',
+          chart2: 'rgb(36 107 79 / <alpha-value>)',
+          chart3: 'rgb(138 87 24 / <alpha-value>)',
+          chart4: 'rgb(89 107 134 / <alpha-value>)',
+          chart5: 'rgb(138 62 77 / <alpha-value>)',
+          ring: 'rgb(23 62 103 / <alpha-value>)',
+        },
+        fontFamily: {
+          heading: ['var(--font-heading, Inter)', 'system-ui'],
+          body: ['var(--font-body, Inter)', 'system-ui'],
+        },
+        borderRadius: { DEFAULT: 'var(--radius, 12px)', theme: 'var(--radius, 12px)' },
+      }}
+    };
+</script>
+
+  <!-- Iconify Web Component -->
+  <script src="https://code.iconify.design/iconify-icon/2.3.0/iconify-icon.min.js"></script>
+
+  <!-- Google Fonts -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap">
+
+  <!-- Design Tokens + Custom Classes -->
+  <style>
+  :root {
+    --color-background: #F7F5F0;
+    --color-foreground: #12263F;
+    --color-primary: #173E67;
+    --color-primary-foreground: #FFFFFF;
+    --color-secondary: #DCE8F2;
+    --color-secondary-foreground: #173E67;
+    --color-accent: #8A5718;
+    --color-accent-foreground: #FFFFFF;
+    --color-muted: #EAE8E2;
+    --color-muted-foreground: #526275;
+    --color-card: #FFFFFF;
+    --color-card-foreground: #12263F;
+    --color-border: #CDD5DD;
+    --color-input: #FFFFFF;
+    --color-destructive: #B42318;
+    --color-destructive-foreground: #FFFFFF;
+    --color-success: #246B4F;
+    --color-success-foreground: #FFFFFF;
+    --color-chart1: #173E67;
+    --color-chart2: #246B4F;
+    --color-chart3: #8A5718;
+    --color-chart4: #596B86;
+    --color-chart5: #8A3E4D;
+    --font-heading: 'Source Serif 4', sans-serif;
+    --font-body: 'Source Sans 3', sans-serif;
+    --radius: 12px;
+  }
+
+  body {
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    margin: 0;
+    padding: 0;
+  }
+
+  .kk-header { position: sticky; top: 0; z-index: 20; padding-top: max(20px, calc(env(safe-area-inset-top) + 10px)); }
+  .kk-updated { font-size: 12px; color: var(--color-muted-foreground); }
+  main p { text-align: justify; }
+  </style>
+</head>
+<body class="bg-background text-foreground m-0 p-0">
+  <div class="min-h-screen w-full pb-10" style="padding-bottom: max(40px, env(safe-area-inset-bottom));">
+
+    <header class="kk-header border-b border-border bg-background px-5 pb-5 sm:px-8 lg:px-12">
+      <div class="mx-auto max-w-[720px]">
+        <div class="flex items-center gap-3">
+          <a href="reklams-z-kullan-m.html" id="geri-btn" aria-label="Geri dön" class="flex h-10 w-10 shrink-0 items-center justify-center rounded-theme border border-border bg-card text-primary">
+            <iconify-icon icon="lucide:arrow-left" class="text-xl"></iconify-icon>
+          </a>
+          <div>
+            <h1 class="font-heading text-[21px] font-bold leading-tight text-foreground sm:text-[26px]">Kullanım Koşulları</h1>
+            <p class="kk-updated mt-0.5">Son güncelleme: Ağustos 2026</p>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="mx-auto max-w-[720px] px-5 pt-6 sm:px-8 lg:px-12">
+
+      <section class="rounded-theme border border-border bg-card p-4 shadow-sm sm:p-5">
+        <p class="text-sm leading-6 text-muted-foreground">
+          Hukuki Süre uygulamasını ("Uygulama") indirerek veya kullanarak bu Kullanım Koşulları'nı kabul etmiş sayılırsınız. Lütfen kullanmadan önce dikkatle okuyun.
+        </p>
+      </section>
+
+      <section class="mt-7">
+        <div class="flex items-center gap-2.5">
+          <span class="flex h-9 w-9 items-center justify-center rounded-full bg-secondary text-primary">
+            <iconify-icon icon="lucide:calculator" class="text-lg"></iconify-icon>
+          </span>
+          <h2 class="font-heading text-lg font-semibold text-foreground">Hizmetin niteliği</h2>
+        </div>
+        <div class="mt-4 rounded-theme border border-border bg-card p-4 shadow-sm sm:p-5">
+          <p class="text-sm leading-6 text-card-foreground">
+            Uygulama, girdiğiniz tebligat türü ve tarihine göre ilgili mevzuata (HMK, İİK ve ilgili diğer kanunlar) dayalı bir <strong>son gün hesaplaması</strong> sunar; anımsatıcı bildirimleri ve geçmiş kayıt takibi gibi yardımcı işlevler içerir.
+          </p>
+        </div>
+      </section>
+
+      <section class="mt-7">
+        <div class="flex items-center gap-2.5">
+          <span class="flex h-9 w-9 items-center justify-center rounded-full bg-destructive/10 text-destructive">
+            <iconify-icon icon="lucide:alert-triangle" class="text-lg"></iconify-icon>
+          </span>
+          <h2 class="font-heading text-lg font-semibold text-foreground">Hukuki danışmanlık değildir</h2>
+        </div>
+        <div class="mt-4 rounded-theme border border-destructive/30 bg-destructive/5 p-4 shadow-sm sm:p-5">
+          <p class="text-sm leading-6 text-card-foreground">
+            Uygulama <strong>yalnızca genel bilgilendirme ve öngörü amaçlıdır</strong>; resmi bir hukuki görüş, avukatlık hizmeti veya hukuki danışmanlık yerine geçmez ve avukat-müvekkil ilişkisi kurmaz. Hesaplama sonuçları, girilen bilgilerin doğruluğuna ve mevzuatın güncelliğine bağlıdır; olağanüstü hâller, tebligat usulündeki özel durumlar veya içtihat değişiklikleri sonucu etkileyebilir. Kritik veya bağlayıcı bir süre söz konusu olduğunda, sonucu resmi kaynaklardan teyit etmeniz ve gerekirse bir avukata danışmanız önerilir. Uygulama'nın geliştiricisi, hesaplama sonuçlarının kullanımından doğabilecek hak kayıpları veya zararlardan sorumlu tutulamaz.
+          </p>
+        </div>
+      </section>
+
+      <section class="mt-7">
+        <div class="flex items-center gap-2.5">
+          <span class="flex h-9 w-9 items-center justify-center rounded-full bg-secondary text-primary">
+            <iconify-icon icon="lucide:sparkles" class="text-lg"></iconify-icon>
+          </span>
+          <h2 class="font-heading text-lg font-semibold text-foreground">Hukuki Süre+ abonelik şartları</h2>
+        </div>
+        <div class="mt-4 rounded-theme border border-border bg-card p-4 shadow-sm sm:p-5">
+          <p class="text-sm leading-6 text-card-foreground">
+            Hukuki Süre+, App Store üzerinden aylık veya yıllık olarak satın alınabilen, otomatik yenilenen bir abonelik hizmetidir. Fiyat ve dönem, satın alma ekranında App Store tarafından gösterildiği şekildedir. Abonelik, mevcut dönem bitiminden en az 24 saat önce iptal edilmediği sürece otomatik olarak yenilenir ve ödeme, onay anında App Store hesabınızdan tahsil edilir. Aboneliği istediğiniz zaman cihazınızın App Store ayarlarından iptal edebilirsiniz; iptal, mevcut dönemin sonunda geçerli olur. Ücret iadeleri Apple'ın kendi politikalarına tabidir, tarafımızca yapılamaz.
+          </p>
+        </div>
+      </section>
+
+      <section class="mt-7">
+        <div class="flex items-center gap-2.5">
+          <span class="flex h-9 w-9 items-center justify-center rounded-full bg-secondary text-primary">
+            <iconify-icon icon="lucide:copyright" class="text-lg"></iconify-icon>
+          </span>
+          <h2 class="font-heading text-lg font-semibold text-foreground">Fikri mülkiyet</h2>
+        </div>
+        <div class="mt-4 rounded-theme border border-border bg-card p-4 shadow-sm sm:p-5">
+          <p class="text-sm leading-6 text-card-foreground">
+            Uygulama içindeki tasarım, logo, metin ve yazılım Uygulama geliştiricisine aittir. Uygulama'yı kopyalamak, tersine mühendislik yapmak veya izinsiz dağıtmak yasaktır. Hesaplama mantığının dayandığı kanun metinleri resmî mevzuattır ve telife tabi değildir.
+          </p>
+        </div>
+      </section>
+
+      <section class="mt-7">
+        <div class="flex items-center gap-2.5">
+          <span class="flex h-9 w-9 items-center justify-center rounded-full bg-secondary text-primary">
+            <iconify-icon icon="lucide:shield-off" class="text-lg"></iconify-icon>
+          </span>
+          <h2 class="font-heading text-lg font-semibold text-foreground">Sorumluluğun sınırlandırılması</h2>
+        </div>
+        <div class="mt-4 rounded-theme border border-border bg-card p-4 shadow-sm sm:p-5">
+          <p class="text-sm leading-6 text-card-foreground">
+            Uygulama "olduğu gibi" sunulur. Kesintisiz veya hatasız çalışacağı garanti edilmez. Yürürlükteki mevzuatın izin verdiği azami ölçüde, Uygulama'nın kullanımından veya kullanılamamasından doğan doğrudan ya da dolaylı zararlardan geliştirici sorumlu tutulamaz.
+          </p>
+        </div>
+      </section>
+
+      <section class="mt-7 rounded-theme border border-border bg-card p-4 shadow-sm sm:p-5">
+        <div class="flex items-start gap-3">
+          <iconify-icon icon="lucide:refresh-cw" class="mt-0.5 shrink-0 text-lg text-primary"></iconify-icon>
+          <p class="text-xs leading-5 text-muted-foreground">Bu koşullar zaman zaman güncellenebilir; güncel sürüm her zaman bu sayfada yayınlanır. Uygulama'yı kullanmaya devam etmeniz, güncel koşulları kabul ettiğiniz anlamına gelir. Uyuşmazlıklarda Türk hukuku uygulanır, Türkiye Cumhuriyeti mahkemeleri ve icra daireleri yetkilidir.</p>
+        </div>
+      </section>
+
+      <section class="mt-7">
+        <div class="flex items-center gap-2.5">
+          <span class="flex h-9 w-9 items-center justify-center rounded-full bg-secondary text-primary">
+            <iconify-icon icon="lucide:mail" class="text-lg"></iconify-icon>
+          </span>
+          <h2 class="font-heading text-lg font-semibold text-foreground">İletişim</h2>
+        </div>
+        <div class="mt-4 rounded-theme border border-border bg-card p-4 shadow-sm sm:p-5">
+          <p class="text-sm leading-6 text-card-foreground">Sorularınız için: <a href="mailto:team.hancizade@gmail.com" class="font-semibold text-primary underline underline-offset-2">team.hancizade@gmail.com</a></p>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script>
+    // Geri butonu: mümkünse tarayıcı geçmişinde bir önceki sayfaya döner;
+    // sayfa doğrudan açıldıysa (geçmiş yoksa) abonelik sayfasına düşer.
+    (function() {
+      var geriBtn = document.getElementById('geri-btn');
+      if (!geriBtn) return;
+      geriBtn.addEventListener('click', function(e) {
+        if (window.history.length > 1) {
+          e.preventDefault();
+          window.history.back();
+        }
+      });
+    })();
+  </script>
+  <script>
+    // Icon self-healing: a missing icon name renders as INVISIBLE empty space
+    // (iconify-icon fails silently). Its `status` property ('rendered' |
+    // 'loading' | 'failed') lets us swap failures to a neutral glyph.
+    (function() {
+      var els = document.querySelectorAll('iconify-icon');
+      for (var i = 0; i < els.length; i++) (function(el) {
+        var tries = 0;
+        (function check() {
+          var s = el.status;
+          if (s === 'failed') el.setAttribute('icon', 'lucide:circle');
+          else if (s !== 'rendered' && tries++ < 40) setTimeout(check, 250);
+        })();
+      })(els[i]);
+    })();
+  </script>
+</body>
+</html>
